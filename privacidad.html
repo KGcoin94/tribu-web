@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Tribu · Política de privacidad</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #F2F4EE; color: #1E2A24; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 22px 64px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 34px 0 8px; }
+  .sub { color: #5B6B62; margin: 0 0 26px; }
+  .caja { background: #fff; border-radius: 18px; padding: 18px 20px; margin: 18px 0; }
+  ul { padding-left: 22px; } li { margin: 4px 0; }
+  a { color: #2F6B4F; font-weight: 600; }
+  .puntos { display: flex; gap: 8px; margin-bottom: 18px; }
+  .puntos span { width: 18px; height: 18px; border-radius: 50%; }
+  hr { border: 0; border-top: 1px solid #D8DDD5; margin: 44px 0 24px; }
+  small { color: #5B6B62; }
+</style>
+</head>
+<body>
+<main>
+  <div class="puntos" aria-hidden="true">
+    <span style="background:#2F6B4F"></span><span style="background:#F2A27A"></span><span style="background:#7FB2DF"></span><span style="background:#E9C46A"></span>
+  </div>
+  <h1>Política de privacidad</h1>
+  <p class="sub">Tribu · App familiar · Última actualización: 16 de diciembre de 2026</p>
+
+  <div class="caja">
+    <strong>En resumen:</strong> Tribu guarda solo lo que escribís en la app para compartirlo entre los miembros
+    de vuestra tribu. Sin cuentas, sin contraseñas, sin publicidad, sin seguimiento y sin venta de datos.
+    Podéis borrarlo todo desde la propia app, cuando queráis.
+  </div>
+
+  <h2>Qué datos guarda Tribu</h2>
+  <ul>
+    <li><strong>Vuestro nombre o apodo</strong> en la tribu (por ejemplo, «Papá»).</li>
+    <li><strong>Lo que añadís:</strong> citas (título, para quién, fecha, lugar, notas y recordatorios), lista de la
+      compra, trámites, lugares guardados y votos a los planes. Algunas citas pueden ser médicas (pediatra, vacunas…):
+      se tratan con el mismo cuidado y solo las ven los miembros de vuestra tribu.</li>
+    <li><strong>Una llave secreta por iPhone</strong>, creada al azar al unirse. En el servidor solo se guarda su huella
+      cifrada (SHA-256), nunca la llave.</li>
+  </ul>
+  <p>Tribu <strong>no</strong> pide ni guarda: correo electrónico, teléfono, contactos, fotos, ubicación del iPhone,
+    datos de pago ni identificadores publicitarios. No hay analítica ni publicidad.</p>
+
+  <h2>Para qué se usan</h2>
+  <p>Únicamente para que la app funcione: mostrar y sincronizar la información entre los iPhone de vuestra tribu y
+    programar en cada iPhone los recordatorios de las citas. Nunca se usan para publicidad ni para crear perfiles,
+    y nunca se venden ni se ceden.</p>
+
+  <h2>Quién puede verlos</h2>
+  <p>Solo los iPhone que forman parte de vuestra tribu, gracias a su llave secreta. Para unirse hace falta un código
+    de invitación de 12 caracteres, válido 7 días, que podéis desactivar en cualquier momento.</p>
+
+  <h2>Dónde se guardan</h2>
+  <ul>
+    <li><strong>Servidor:</strong> Supabase, en un centro de datos de la Unión Europea (París, Francia), con cifrado en
+      tránsito (HTTPS) y en reposo.</li>
+    <li><strong>En el iPhone:</strong> la llave secreta y una copia de los datos para poder abrir la app sin conexión.</li>
+  </ul>
+
+  <h2>Servicios externos</h2>
+  <ul>
+    <li><strong>Búsqueda de direcciones:</strong> al buscar un lugar que no está guardado, el texto de la búsqueda se envía
+      a Photon (photon.komoot.io, basado en OpenStreetMap) para encontrar la dirección. No se envía ningún otro dato.</li>
+    <li><strong>Mapas:</strong> «Cómo llegar» abre Apple Mapas con la dirección elegida.</li>
+    <li><strong>Webs oficiales y planes:</strong> los enlaces abren las webs de las administraciones o del Ayuntamiento
+      de Madrid en el navegador. Los planes de la semana se eligen a partir de la agenda en datos abiertos del
+      Ayuntamiento de Madrid; para ello no se envía ningún dato vuestro.</li>
+  </ul>
+
+  <h2>Cuánto tiempo y cómo borrarlos</h2>
+  <ul>
+    <li>Los datos se conservan mientras uséis la tribu.</li>
+    <li><strong>Ajustes ⚙︎ › «Sacar este iPhone de la tribu»</strong>: borra vuestro nombre y vuestros votos; si sois el
+      último miembro, se borra la tribu entera con todos sus datos.</li>
+    <li><strong>Ajustes ⚙︎ › «Borrar la tribu y todos los datos»</strong>: borra al instante y para todos las citas, la
+      compra, el papeleo, los lugares y los miembros.</li>
+    <li>Las citas pasadas dejan de mostrarse a los 45 días.</li>
+  </ul>
+
+  <h2>Menores</h2>
+  <p>Tribu está pensada para madres y padres. Los datos de los niños (por ejemplo, una cita con el pediatra) solo los
+    introducen sus padres y solo los ven los miembros de su tribu.</p>
+
+  <h2>Vuestros derechos</h2>
+  <p>Podéis acceder a vuestros datos, corregirlos y borrarlos directamente desde la app. Para cualquier duda o para
+    ejercer vuestros derechos según el RGPD, escribid desde la <a href="./">página de ayuda</a>. También podéis
+    reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, se actualizará esta página y su fecha.</p>
+
+  <hr>
+  <h2 lang="en">Privacy policy (English summary)</h2>
+  <p lang="en">Tribu stores only what family members enter in the app (a nickname, appointments, shopping list,
+    paperwork, saved places and plan votes) to sync it between the iPhones of the same family group. No account,
+    email, phone number, location, contacts, analytics, advertising or tracking. Each iPhone holds a random secret key;
+    the server keeps only its SHA-256 hash. Data is hosted by Supabase in the EU (Paris). Address searches send the typed
+    text to Photon (OpenStreetMap). Everything can be deleted at any time in Settings › “Borrar la tribu y todos los
+    datos”. Contact: see the <a href="./">support page</a>.</p>
+  <p><small>Tribu · <a href="./">Ayuda</a></small></p>
+</main>
+</body>
+</html>
