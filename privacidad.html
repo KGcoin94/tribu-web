@@ -28,7 +28,7 @@
     <span style="background:#2F6B4F"></span><span style="background:#F2A27A"></span><span style="background:#7FB2DF"></span><span style="background:#E9C46A"></span>
   </div>
   <h1>Política de privacidad</h1>
-  <p class="sub">Tribu · App familiar · Última actualización: 16 de diciembre de 2026</p>
+  <p class="sub">Tribu · App familiar · Última actualización: 18 de diciembre de 2026</p>
 
   <div class="caja">
     <strong>En resumen:</strong> Tribu guarda solo lo que escribís en la app para compartirlo entre los miembros
@@ -39,14 +39,26 @@
   <h2>Qué datos guarda Tribu</h2>
   <ul>
     <li><strong>Vuestro nombre o apodo</strong> en la tribu (por ejemplo, «Papá»).</li>
+    <li><strong>El código postal de vuestra casa</strong> (solo el código, nunca la dirección), para proponeros planes
+      cerca y abrir la web de cita médica de vuestra comunidad autónoma. Se puede cambiar en Ajustes.</li>
     <li><strong>Lo que añadís:</strong> citas (título, para quién, fecha, lugar, notas y recordatorios), lista de la
       compra, trámites, lugares guardados y votos a los planes. Algunas citas pueden ser médicas (pediatra, vacunas…):
       se tratan con el mismo cuidado y solo las ven los miembros de vuestra tribu.</li>
     <li><strong>Una llave secreta por iPhone</strong>, creada al azar al unirse. En el servidor solo se guarda su huella
       cifrada (SHA-256), nunca la llave.</li>
   </ul>
-  <p>Tribu <strong>no</strong> pide ni guarda: correo electrónico, teléfono, contactos, fotos, ubicación del iPhone,
-    datos de pago ni identificadores publicitarios. No hay analítica ni publicidad.</p>
+  <p>Tribu <strong>no</strong> pide ni guarda: correo electrónico, teléfono, contactos, la ubicación del iPhone,
+    fotos, datos de pago ni identificadores publicitarios. No hay analítica ni publicidad.</p>
+
+  <h2>Permisos del iPhone (todos opcionales)</h2>
+  <ul>
+    <li><strong>Cámara y fotos:</strong> solo si leéis un ticket de la compra. El ticket se lee en el propio iPhone
+      (reconocimiento de texto de Apple); la foto no se envía ni se guarda. A la lista solo llegan los nombres de los
+      productos que confirmáis; nombres de personas, teléfonos, DNI o direcciones del ticket se descartan.</li>
+    <li><strong>Ubicación:</strong> solo si tocáis «Ver dónde estoy» en el mapa de planes. Se usa en el iPhone para
+      mostraros en el mapa y nunca se envía ni se guarda.</li>
+    <li><strong>Notificaciones:</strong> para los recordatorios, que se programan en cada iPhone.</li>
+  </ul>
 
   <h2>Para qué se usan</h2>
   <p>Únicamente para que la app funcione: mostrar y sincronizar la información entre los iPhone de vuestra tribu y
@@ -68,10 +80,15 @@
   <ul>
     <li><strong>Búsqueda de direcciones:</strong> al buscar un lugar que no está guardado, el texto de la búsqueda se envía
       a Photon (photon.komoot.io, basado en OpenStreetMap) para encontrar la dirección. No se envía ningún otro dato.</li>
-    <li><strong>Mapas:</strong> «Cómo llegar» abre Apple Mapas con la dirección elegida.</li>
-    <li><strong>Webs oficiales y planes:</strong> los enlaces abren las webs de las administraciones o del Ayuntamiento
-      de Madrid en el navegador. Los planes de la semana se eligen a partir de la agenda en datos abiertos del
-      Ayuntamiento de Madrid; para ello no se envía ningún dato vuestro.</li>
+    <li><strong>Mapas:</strong> «Cómo llegar» abre Apple Mapas con la dirección elegida. El fondo del mapa de planes se
+      descarga de los servidores de OpenStreetMap (tile.openstreetmap.org), que, como cualquier web, reciben la
+      dirección IP y la zona del mapa que se muestra; ningún dato de la tribu.</li>
+    <li><strong>Webs oficiales y planes:</strong> los enlaces abren en el navegador las webs de las administraciones
+      (por ejemplo, la cita médica de vuestra comunidad). Los planes de los próximos días se eligen en nuestro servidor,
+      cerca de vuestro código postal, a partir de agendas en datos abiertos (hoy, la del Ayuntamiento de Madrid); para
+      ello no se envía ningún dato vuestro a nadie.</li>
+    <li><strong>Códigos postales:</strong> la lista de códigos postales de España viene de GeoNames (geonames.org,
+      CC BY 4.0) y está guardada en nuestro servidor; comprobar vuestro código no lo envía a nadie más.</li>
   </ul>
 
   <h2>Cuánto tiempo y cómo borrarlos</h2>
@@ -98,12 +115,15 @@
 
   <hr>
   <h2 lang="en">Privacy policy (English summary)</h2>
-  <p lang="en">Tribu stores only what family members enter in the app (a nickname, appointments, shopping list,
-    paperwork, saved places and plan votes) to sync it between the iPhones of the same family group. No account,
-    email, phone number, location, contacts, analytics, advertising or tracking. Each iPhone holds a random secret key;
-    the server keeps only its SHA-256 hash. Data is hosted by Supabase in the EU (Paris). Address searches send the typed
-    text to Photon (OpenStreetMap). Everything can be deleted at any time in Settings › “Borrar la tribu y todos los
-    datos”. Contact: see the <a href="./">support page</a>.</p>
+  <p lang="en">Tribu stores only what family members enter in the app (a nickname, the home postal code,
+    appointments, shopping list, paperwork, saved places and plan votes) to sync it between the iPhones of the same
+    family group. The postal code (never the street address) is used to suggest nearby plans and open the right regional
+    health-appointment website. No account, email, phone number, contacts, analytics, advertising or tracking. The
+    iPhone's location (map button) and receipt photos are processed on the device only and are never sent or stored.
+    Each iPhone holds a random secret key; the server keeps only its SHA-256 hash. Data is hosted by Supabase in the EU
+    (Paris). Address searches send the typed text to Photon (OpenStreetMap); map tiles are loaded from OpenStreetMap.
+    Everything can be deleted at any time in Settings › “Borrar la tribu y todos los datos”. Contact: see the
+    <a href="./">support page</a>.</p>
   <p><small>Tribu · <a href="./">Ayuda</a></small></p>
 </main>
 </body>
